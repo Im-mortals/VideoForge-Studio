@@ -1,0 +1,9 @@
+{
+  "projectId": "e68c1fb7-8818-4517-990e-e829bf628173",
+  "createdAt": 1772524004938,
+  "version": "1.0",
+  "startupCommands": [
+    "bun install; bun run dev"
+  ],
+  "templateId": "nextjs"
+}
